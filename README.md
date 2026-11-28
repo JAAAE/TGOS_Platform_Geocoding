@@ -1,4 +1,7 @@
 # TGOS_Platform_Geocoding
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JAAAE/TGOS_Platform_Geocoding/blob/main/TGOS%20Geocoding.ipynb)
+
 Automatically geocoding via Python on the TGOS platform(https://api.tgos.tw/TGOS_MAP_API/Docs/Example/99)
 
 * `Motivation`：The TGOS platform allows users to geocode addresses by entering them into the search box, offering an alternative to the official TGOS geocoding service, which has a daily limit of 10,000 addresses.
